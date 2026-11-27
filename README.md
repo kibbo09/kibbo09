@@ -1,27 +1,23 @@
-<div align="center">
-  <img src="https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAxL3Jhd3BpeGVsb2ZmaWNlOF9sb2ZpX2NvZmZlZV9zaG9wX2JhY2tncm91bmRfX2luX3RoZV9zdHlsZV9vZl9hbl83ODhhOGQ2MC0xMGYwLTRlZmItODA3NC0xNzlhYTJiYTk0MWRfMS5qcGc.jpg" width="230" align="right" alt="Lo-fi coffee shop illustration" />  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1100&color=A760F7&center=true&vCenter=true&width=520&lines=Hello%2C+I%27m+Brayan;Full-Stack+Developer;Store+Associate;Building+systems+and+multiplayer+projects" alt="Animated introduction: Brayan, Full-Stack Developer, Store Associate" />  
+<div align="center"><img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:57427D,55:B89ADA,100:F9C8D9&amp;height=85&amp;section=header&amp;animation=twinkling" /><sub>✦   K I B B O   ✦</sub>
+Brayan Bicet
+<img width="480" alt="Full-Stack Developer · Store Associate" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=2400&amp;pause=1400&amp;color=B98BD8&amp;center=true&amp;vCenter=true&amp;width=480&amp;lines=Full-Stack+Developer;Store+Associate;Lua+scripting+%26+multiplayer+tools" /></div>☾   About me
+<img align="right" width="24%" src="https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAxL3Jhd3BpeGVsb2ZmaWNlOF9sb2ZpX2NvZmZlZV9zaG9wX2JhY2tncm91bmRfX2luX3RoZV9zdHlsZV9vZl9hbl83ODhhOGQ2MC0xMGYwLTRlZmItODA3NC0xNzlhYTJiYTk0MWRfMS5qcGc.jpg" alt="A quiet lo-fi coffee shop" />I’m Brayan, also known as Kibbo. I started coding around 2017–2018. These days I work as a store associate and build tools for multiplayer communities.
+
+My favorite part is where a script meets its interface — turning a server command into a menu that a player can use on the first try.
+<br clear="all" />✧   Selected work
+Project	What I worked on
+One Pixel Studios · 2019–2026	Development tools and custom systems. “A single pixel can change everything.”
+Ascend Roleplay	Multiplayer roleplay development.
+Private tools	Discord ticket workflows, moderation logs and FiveM integrations.
 
 
-  <p><strong>Full-Stack Developer&nbsp; • &nbsp;Store Associate</strong></p>
-  <p>Interested in systems, scripting, multiplayer projects, and thoughtful UI/UX.</p>
-  <a href="https://www.instagram.com/bbry_8/">
-    <img src="https://img.shields.io/badge/Instagram-@bbry__8-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: @bbry_8" />
-  </a>
-  <img src="https://img.shields.io/badge/Discord-trabajado-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: trabajado" />  
+✧   Toolkit
+Languages
+<img src="https://skillicons.dev/icons?i=lua,python,js,cs,html,css&amp;theme=dark" height="38" alt="Lua, Python, JavaScript, C#, HTML and CSS" />
 
-
-<img src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif" height="54" alt="Animated character" />
-</div>👤 About Me
-I’m Brayan, a developer who enjoys turning ideas into practical software and polished digital experiences. My interests include systems, scripting, multiplayer development, and UI/UX. Alongside development, I work as a store associate.
-🛠️ Tech Stack
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,lua,js,html,css,cs,nodejs,react,mongodb,git" alt="Python, Lua, JavaScript, HTML, CSS, C sharp, Node.js, React, MongoDB, and Git" />
-</div>🚀 Areas of Interest
-<div align="center">
-  <img src="https://img.shields.io/badge/Full--Stack-Development-A760F7?style=flat-square" alt="Full-Stack Development" />
-  <img src="https://img.shields.io/badge/Game-Multiplayer-5865F2?style=flat-square" alt="Multiplayer development" />
-  <img src="https://img.shields.io/badge/UI%2FUX-Design-E4405F?style=flat-square" alt="UI and UX design" />
-  <img src="https://img.shields.io/badge/Automation-Tools-333333?style=flat-square" alt="Automation tools" />
-</div><div align="center">⭐ Thanks for stopping by!
-Connect with me on Instagram.
-</div>
+Frameworks & tools
+<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,git&amp;theme=dark" height="38" alt="React, Node.js, MongoDB and Git" />
+<div align="center"><img src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif" height="52" alt="Kyubey animated pixel mascot" />♡   Say hello
+<a href="https://www.instagram.com/bbry_8/"><img src="https://img.shields.io/badge/Instagram-bbry__8-EBC1D1?style=for-the-badge&amp;logo=instagram&amp;logoColor=white&amp;labelColor=61475B" alt="Instagram @bbry_8" /></a>
+<img src="https://img.shields.io/badge/Discord-trabajado-CABDEA?style=for-the-badge&amp;logo=discord&amp;logoColor=white&amp;labelColor=504663" alt="Discord trabajado" />
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:F9C8D9,55:B89ADA,100:57427D&amp;height=65&amp;section=footer" /></div>
